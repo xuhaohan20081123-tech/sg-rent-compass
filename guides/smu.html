@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M32 12l10 30-10-7-10 7z' fill='%23fff'/%3E%3C/svg%3E">
+  <title>SMU Rental &amp; MRT Commute Guide | SG Rent Compass</title>
+  <meta name="description" content="A bilingual, indicative guide to choosing a room near SMU by estimated Bras Basah commute, transfer time, and monthly rent band.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sg-rent-compass.pages.dev/guides/smu.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SG Rent Compass">
+  <meta property="og:title" content="SMU Rental &amp; MRT Commute Guide">
+  <meta property="og:description" content="Use Bras Basah as an SMU planning proxy and compare central rent bands against a realistic commute cap.">
+  <meta property="og:url" content="https://sg-rent-compass.pages.dev/guides/smu.html">
+  <meta property="og:locale" content="en_SG">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "SMU Rental & MRT Commute Guide",
+      "description": "A bilingual, indicative guide to choosing a room near SMU by estimated Bras Basah commute, transfer time, and monthly rent band.",
+      "url": "https://sg-rent-compass.pages.dev/guides/smu.html",
+      "inLanguage": ["en-SG", "zh-CN"],
+      "isPartOf": {
+        "@type": "WebApplication",
+        "name": "SG Rent Compass",
+        "url": "https://sg-rent-compass.pages.dev/"
+      }
+    }
+  </script>
+  <style>
+    :root{--canvas:#f6f8fa;--ink:#0f172a;--muted:#475569;--teal:#0f766e;--teal-dark:#0b5f59;--border:#d7e0e8;--white:#fff;--amber:#b45309}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--canvas);color:var(--ink);font-family:"Avenir Next","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--teal-dark);text-underline-offset:3px}
+    a:focus-visible,button:focus-visible{outline:3px solid #d97706;outline-offset:3px}
+    [data-lang]{display:none!important}
+    html[data-active-lang="en"] [data-lang="en"],html[data-active-lang="zh"] [data-lang="zh"]{display:revert!important}
+    .skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;background:var(--ink);color:#fff;border-radius:6px}
+    .skip-link:focus{top:10px}
+    .wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--border)}
+    .header-row{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap}
+    .brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:900}
+    .header-tools{display:flex;align-items:center;gap:10px;min-width:0}
+    .back-link{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+    .lang-switch{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:8px;background:var(--canvas)}
+    .lang-switch button{border:0;border-radius:6px;background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:800;padding:6px 9px;cursor:pointer;white-space:nowrap}
+    .lang-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+    .hero{background:var(--white);border-bottom:1px solid var(--border)}
+    .hero-grid{display:grid;gap:34px;padding:46px 0 44px}
+    .eyebrow{margin:0 0 12px;color:var(--teal-dark);font-size:12px;font-weight:800;text-transform:uppercase}
+    h1{margin:0;max-width:760px;font-size:34px;line-height:1.12;font-weight:850}
+    .lead{margin:18px 0 0;max-width:700px;color:var(--muted);font-size:17px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid transparent;border-radius:8px;font-weight:800;text-decoration:none;line-height:1.25}
+    .btn-primary{background:var(--teal);color:#fff}
+    .btn-primary:hover{background:var(--teal-dark)}
+    .btn-secondary{background:#fff;color:var(--ink);border-color:var(--border)}
+    .fine{margin:14px 0 0;color:var(--muted);font-size:13px}
+    .route-panel{border:1px solid var(--border);border-radius:8px;padding:18px 18px 16px;background:var(--canvas)}
+    .panel-label{margin:0 0 12px;color:var(--muted);font-size:12px;font-weight:800;text-transform:uppercase}
+    .route-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .route-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+    .route-list li:last-child{border-bottom:0;padding-bottom:0}
+    .route-list small{display:block;color:var(--muted)}
+    .line-chip{display:inline-grid;place-items:center;min-width:38px;padding:3px 7px;border-radius:5px;color:#fff;font-size:12px;font-weight:900}
+    .cc{background:#b86f00}.ew{background:#147d64}.ns{background:#c92a2a}.ne{background:#7a3e9d}.dt{background:#2364aa}
+    .panel-note{margin:13px 0 0;color:var(--muted);font-size:12px}
+    .section{padding:48px 0;border-bottom:1px solid var(--border)}
+    .section.white{background:var(--white)}
+    .section-grid{display:grid;gap:28px}
+    .prose{max-width:760px}
+    h2{margin:0 0 14px;font-size:27px;line-height:1.2}
+    h3{margin:0 0 8px;font-size:18px;line-height:1.3}
+    .prose p{margin:0 0 14px;color:var(--muted)}
+    .steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+    .steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+    .step-no{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#d9efec;color:var(--teal-dark);font-weight:900;font-size:13px}
+    .steps p{margin:3px 0 0;color:var(--muted);font-size:14px}
+    .station-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+    .station-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--border)}
+    .station-row strong{display:block}
+    .station-row small{display:block;color:var(--muted);margin-top:2px}
+    .rent{text-align:right;white-space:nowrap}
+    .rent strong{font-variant-numeric:tabular-nums}
+    .rent small{font-size:12px}
+    .callout{border-left:4px solid var(--amber);padding:10px 0 10px 14px;margin-top:20px;color:var(--muted);font-size:14px}
+    .faq{display:grid;gap:22px}
+    .faq article{max-width:800px}
+    .faq p{margin:5px 0 0;color:var(--muted)}
+    .cta-band{background:var(--ink);color:#fff;padding:38px 0}
+    .cta-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta-row h2{margin:0 0 6px;font-size:26px}
+    .cta-row p{margin:0;color:#cbd5e1}
+    .cta-row .btn-primary{background:#fff;color:var(--ink);flex:none}
+    .related{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:14px;font-weight:700}
+    footer{padding:28px 0 36px;color:var(--muted);font-size:13px}
+    .footer-row{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer p{margin:0;max-width:700px}
+    @media (min-width:860px){
+      .wrap{width:min(1120px,calc(100% - 56px))}
+      .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(310px,.7fr);align-items:center;padding:58px 0 54px}
+      h1{font-size:46px}.section{padding:58px 0}
+      .section-grid{grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:54px}
+      .prose-wide{max-width:820px}
+    }
+    @media (max-width:640px){
+      .back-link{display:none}.brand{font-size:14px}.actions .btn{width:100%}
+      .station-row{align-items:flex-start}.cta-row{align-items:flex-start;flex-direction:column}.cta-row .btn-primary{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body
+  data-title-en="SMU Rental &amp; MRT Commute Guide | SG Rent Compass"
+  data-title-zh="SMU 租房与地铁通勤指南 | SG Rent Compass"
+  data-desc-en="A bilingual, indicative guide to choosing a room near SMU by estimated Bras Basah commute, transfer time, and monthly rent band."
+  data-desc-zh="以预估百胜地铁站通勤、换乘时间和参考租金区间，规划 SMU 附近租房的双语实用指南。">
+  <a class="skip-link" href="#main"><span data-lang="en">Skip to guide</span><span data-lang="zh">跳到正文</span></a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" data-home-link><span class="brand-mark" aria-hidden="true">RC</span><span>SG Rent Compass</span></a>
+      <div class="header-tools">
+        <a class="back-link" href="../index.html" data-home-link><span data-lang="en">Open planner</span><span data-lang="zh">打开规划器</span></a>
+        <div class="lang-switch" role="group" aria-label="Language / 语言">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span data-lang="en">SMU commuter guide</span><span data-lang="zh">SMU 通勤租房指南</span></p>
+          <h1><span data-lang="en">A short commute is easy to price. A fair total cost is harder.</span><span data-lang="zh">短通勤很好找，合理总成本才难判断。</span></h1>
+          <p class="lead"><span data-lang="en">Use Bras Basah MRT plus an estimated 5-minute local access leg as the SMU proxy. Start at 35 minutes, then compare the central rent bands with less central stations on the same lines.</span><span data-lang="zh">本规划器用百胜地铁站加预估 5 分钟本地接驳作为 SMU 代理点，默认上限 35 分钟；接着把市中心租金区间与同线稍外围站点一起比较。</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html?hub=smu&amp;max=35&amp;lang=en" data-plan-link data-hub="smu" data-max="35"><span data-lang="en">Open planner with SMU at 35 min</span><span data-lang="zh">用 SMU 35 分钟打开规划器</span></a>
+            <a class="btn btn-secondary" href="../index.html?lang=en" data-home-link><span data-lang="en">Open default demo</span><span data-lang="zh">打开默认示例</span></a>
+          </div>
+          <p class="fine"><span data-lang="en">No sign-up. Estimates only: MRT ride + 4 min per line change + local access. Rent bands are indicative, not live listings.</span><span data-lang="zh">无需注册。数据仅为估算：地铁乘车 + 每次换线 4 分钟 + 本地接驳；租金区间仅供参考，并非实时房源。</span></p>
+        </div>
+        <aside class="route-panel" aria-label="Illustrative SMU route">
+          <p class="panel-label"><span data-lang="en">Route proxy</span><span data-lang="zh">路线代理点</span></p>
+          <ul class="route-list">
+            <li><span><strong>Bras Basah</strong><small><span data-lang="en">Circle Line + ~5 min local access</span><span data-lang="zh">环线 + 预估 5 分钟本地接驳</span></small></span><span class="line-chip cc">CC</span></li>
+            <li><span><strong>Dhoby Ghaut</strong><small><span data-lang="en">NS / CC / NE interchange nearby</span><span data-lang="zh">附近的南北 / 环 / 东北线换乘点</span></small></span><span class="line-chip ns">NS</span><span class="line-chip cc">CC</span><span class="line-chip ne">NE</span></li>
+            <li><span><strong>City Hall / Bugis</strong><small><span data-lang="en">Central alternatives to price carefully</span><span data-lang="zh">需仔细比较租金与换乘的市中心备选</span></small></span><span class="line-chip ew">EW</span><span class="line-chip dt">DT</span></li>
+          </ul>
+          <p class="panel-note"><span data-lang="en">The exact campus entrance determines whether the final walk is pleasant or hot.</span><span data-lang="zh">具体教学楼入口会直接决定最后一段步行是否轻松。</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap section-grid">
+        <article class="prose prose-wide">
+          <p class="eyebrow"><span data-lang="en">Stations to test first</span><span data-lang="zh">优先测试的地铁站</span></p>
+          <h2><span data-lang="en">Central convenience usually appears in the rent band.</span><span data-lang="zh">市中心便利，往往会反映在租金区间里。</span></h2>
+          <p><span data-lang="en">These rounded estimates use the SMU preset. The HDB common-room ranges below are indicative monthly planning values in SGD. A S$1,300 cap will be tight around several central stations, so test nearby interchanges or raise the budget deliberately.</span><span data-lang="zh">以下为到 SMU 预设点的取整通勤估算，HDB 普通房区间为每月 SGD 规划参考。S$1,300 预算在部分市中心站点会较紧，可测试邻近换乘站，或明确提高预算。</span></p>
+          <ul class="station-list">
+            <li class="station-row"><span><strong>Bras Basah</strong><small><span data-lang="en">~5 min estimated · 0 transfers</span><span data-lang="zh">预估约 5 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,350-1,800</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Dhoby Ghaut</strong><small><span data-lang="en">~7 min estimated · 0 transfers</span><span data-lang="zh">预估约 7 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,350-1,800</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>City Hall</strong><small><span data-lang="en">~14 min estimated · 1 transfer</span><span data-lang="zh">预估约 14 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,400-1,850</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Bugis</strong><small><span data-lang="en">~17 min estimated · 1 transfer</span><span data-lang="zh">预估约 17 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,300-1,750</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Chinatown</strong><small><span data-lang="en">~17 min estimated · 1 transfer</span><span data-lang="zh">预估约 17 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,300-1,700</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Outram Park</strong><small><span data-lang="en">~20 min estimated · 1 transfer</span><span data-lang="zh">预估约 20 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,350-1,750</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+          </ul>
+          <p class="callout"><span data-lang="en">A lower headline rent may exclude PUB, Wi-Fi, aircon servicing, or agent fees. Enter the quoted rent in the true-cost calculator and compare upfront cash, not only monthly rent.</span><span data-lang="zh">较低的表面租金可能不含水电、网络、冷气保养或中介费。把报价输入真实成本计算器，同时比较前期现金支出，而不只是月租。</span></p>
+        </article>
+
+        <aside class="prose">
+          <p class="eyebrow"><span data-lang="en">Three-step check</span><span data-lang="zh">三步检查</span></p>
+          <h2><span data-lang="en">Protect the budget without hiding the commute.</span><span data-lang="zh">控制预算，也别忽略通勤。</span></h2>
+          <ol class="steps">
+            <li><span class="step-no">1</span><div><h3><span data-lang="en">Keep 35 minutes as the first cap</span><span data-lang="zh">先用 35 分钟作为上限</span></h3><p><span data-lang="en">The planner adds line-change penalties and the estimated final access leg, not just train time.</span><span data-lang="zh">规划器不仅计算乘车时间，也计入换乘惩罚和预估的最后一段接驳。</span></p></div></li>
+            <li><span class="step-no">2</span><div><h3><span data-lang="en">Add a roommate or partner hub</span><span data-lang="zh">加入室友或伴侣的目的地</span></h3><p><span data-lang="en">SMU plus CBD or one-north makes a compact overlap problem. Compare up to three people.</span><span data-lang="zh">把 SMU 与 CBD 或 one-north 组合，最多同时比较三人的通勤范围。</span></p></div></li>
+            <li><span class="step-no">3</span><div><h3><span data-lang="en">Read near-matches honestly</span><span data-lang="zh">理性看待近似匹配</span></h3><p><span data-lang="en">If every result exceeds the cap or budget, the labelled near-matches show the smallest gap to negotiate.</span><span data-lang="zh">如果结果都超出通勤上限或预算，明确标注的近似匹配会显示最需要协商的差距。</span></p></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section white">
+      <div class="wrap prose prose-wide">
+        <p class="eyebrow"><span data-lang="en">Privacy and limits</span><span data-lang="zh">隐私与限制</span></p>
+        <h2><span data-lang="en">Plan first. Verify before committing.</span><span data-lang="zh">先规划，再核实，最后才承诺。</span></h2>
+        <div class="faq">
+          <article><h3><span data-lang="en">Are these SMU rents live?</span><span data-lang="zh">这些 SMU 附近租金是实时的吗？</span></h3><p><span data-lang="en">No. They are curated planning bands for four room types. Use the outbound links to search current portals and check official HDB/URA statistics.</span><span data-lang="zh">不是。它们是四类房型的离线规划区间；请通过外链搜索当前房源，并核对 HDB/URA 官方数据。</span></p></article>
+          <article><h3><span data-lang="en">Why count a 4-minute transfer penalty?</span><span data-lang="zh">为什么要加 4 分钟换乘惩罚？</span></h3><p><span data-lang="en">Changing lines takes walking, waiting, and sometimes a second wait. Four minutes per line change keeps a direct ride from looking equivalent to a multi-transfer route.</span><span data-lang="zh">换线需要步行、候车，有时还有第二次等待。每次换线加 4 分钟，避免直达路线与多次换乘路线被看成一样快。</span></p></article>
+          <article><h3><span data-lang="en">What is included in true cost?</span><span data-lang="zh">真实成本包括什么？</span></h3><p><span data-lang="en">The calculator combines rent, utilities, Wi-Fi, aircon amortization, transport, and an estimated stamp duty. It is a planning estimate, not legal or tax advice.</span><span data-lang="zh">计算器汇总租金、水电、网络、冷气摊销、交通和估算印花税，仅供规划，不构成法律或税务意见。</span></p></article>
+        </div>
+        <div class="related" aria-label="Related guides">
+          <a href="nus.html"><span data-lang="en">NUS guide</span><span data-lang="zh">NUS 指南</span></a>
+          <a href="ntu.html"><span data-lang="en">NTU guide</span><span data-lang="zh">NTU 指南</span></a>
+          <a href="cbd.html"><span data-lang="en">CBD guide</span><span data-lang="zh">CBD 指南</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-row">
+        <div><h2><span data-lang="en">Put SMU on the map with your real limits.</span><span data-lang="zh">把 SMU 和你的真实通勤上限一起放到地图上。</span></h2><p><span data-lang="en">Open the planner with SMU pre-filled at 35 minutes, then test rent and a second commuter.</span><span data-lang="zh">用预填的 SMU 35 分钟打开规划器，再测试租金和第二位通勤者。</span></p></div>
+        <a class="btn btn-primary" href="../index.html?hub=smu&amp;max=35&amp;lang=en" data-plan-link data-hub="smu" data-max="35"><span data-lang="en">Find overlap for SMU</span><span data-lang="zh">寻找 SMU 通勤重叠区</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <p><span data-lang="en">SG Rent Compass is an offline-first planning aid. Commute and rent figures are estimates, not live listings, valuations, legal advice, or tax advice.</span><span data-lang="zh">SG Rent Compass 是离线优先的规划工具。通勤和租金数字均为估算，不构成实时房源、估价、法律或税务意见。</span></p>
+      <a href="../index.html" data-home-link><span data-lang="en">SG Rent Compass planner</span><span data-lang="zh">返回 SG Rent Compass 规划器</span></a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const page = document.body.dataset;
+      const description = document.querySelector('meta[name="description"]');
+      const buttons = Array.from(document.querySelectorAll('[data-set-lang]'));
+      const readSavedLanguage = () => { try { return localStorage.getItem('sgrc-language'); } catch { return null; } };
+      const saveLanguage = (language) => { try { localStorage.setItem('sgrc-language', language); } catch { /* Storage is optional. */ } };
+      const applyLanguage = (language, persist = true) => {
+        const lang = language === 'zh' ? 'zh' : 'en';
+        const suffix = lang === 'zh' ? 'Zh' : 'En';
+        root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        root.dataset.activeLang = lang;
+        document.title = page[`title${suffix}`];
+        if (description) description.setAttribute('content', page[`desc${suffix}`]);
+        buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.setLang === lang)));
+        document.querySelectorAll('[data-plan-link]').forEach((link) => {
+          const query = new URLSearchParams({ hub: link.dataset.hub || '', max: link.dataset.max || '35', lang });
+          link.href = `../index.html?${query.toString()}`;
+        });
+        document.querySelectorAll('[data-home-link]').forEach((link) => {
+          link.href = `../index.html?${new URLSearchParams({ lang }).toString()}`;
+        });
+        if (persist) saveLanguage(lang);
+      };
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const initial = requested === 'zh' || requested === 'en' ? requested : readSavedLanguage();
+      applyLanguage(initial, false);
+      buttons.forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.setLang)));
+    })();
+  </script>
+</body>
+</html>

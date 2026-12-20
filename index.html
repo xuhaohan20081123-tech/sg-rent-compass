@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M32 12l10 30-10-7-10 7z' fill='%23fff'/%3E%3C/svg%3E">
+  <title>SG Rent Compass | MRT Commute &amp; Room Rent Planner</title>
+  <meta name="description" content="Compare estimated MRT commutes, indicative room rents, true monthly costs, and Singapore rental checks for up to three commuters.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sg-rent-compass.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SG Rent Compass">
+  <meta property="og:title" content="SG Rent Compass | MRT Commute &amp; Room Rent Planner">
+  <meta property="og:description" content="Overlap 1–3 commutes, check indicative room rents and true costs, then search trusted Singapore rental portals.">
+  <meta property="og:url" content="https://sg-rent-compass.pages.dev/">
+  <meta property="og:locale" content="en_SG">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SG Rent Compass">
+  <meta name="twitter:description" content="A bilingual, zero-scraping Singapore MRT commute and room-rent planner.">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SG Rent Compass",
+    "url": "https://sg-rent-compass.pages.dev/",
+    "description": "Bilingual static planner for overlapping Singapore MRT commutes, indicative room rents, true rental costs, portal search links, and a rental red-flag checklist.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript and ES modules",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en", "zh-CN"],
+    "featureList": [
+      "1–3 commuter MRT overlap finder",
+      "Indicative fair-rent check and true-cost calculator",
+      "Pre-filled Singapore rental portal links",
+      "Interactive rental red-flag checklist",
+      "Shareable URL state and 3:4 PNG summary card"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "SGD"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 17V9a4 4 0 0 1 4-4h6M18 7v8a4 4 0 0 1-4 4H8"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 7V5a2 2 0 0 0-2-2H6a3 3 0 0 0 0 6h14v10a2 2 0 0 1-2 2H6a3 3 0 0 1-3-3V6"/><path d="M16 14h.01"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-checklist" viewBox="0 0 24 24"><path d="m3 7 2 2 4-4M3 17l2 2 4-4M13 6h8M13 12h8M13 18h8"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 4h5v5M10 14 20 4M19 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 7.7 8 9 4.6-1.3 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="16" rx="3"/><path d="M8 19 6 22M16 19l2 3M5 11h14M9 15h.01M15 15h.01M8 7h8"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="SG Rent Compass home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path class="brand-compass" d="m17 29 7-16 7 16-7-4Z"/><circle cx="24" cy="24" r="2.5"/></svg>
+        </span>
+        <span class="brand-copy">
+          <strong data-i18n="brand.name">SG Rent Compass</strong>
+          <small data-i18n="brand.tagline">Plan the commute. Stress-test the rent.</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="tooltip.language">
+          <button type="button" class="language-btn is-active" data-lang-button="zh" aria-pressed="false" lang="zh-CN">中文</button>
+          <button type="button" class="language-btn is-active" data-lang-button="en" aria-pressed="true" lang="en">EN</button>
+        </div>
+        <button type="button" class="btn btn-quiet header-action" id="copy-plan-top" data-i18n-title="tooltip.share">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg>
+          <span class="action-label" data-i18n="nav.share">Copy plan link</span>
+        </button>
+        <button type="button" class="btn btn-primary header-action" id="export-card-top" data-i18n-title="tooltip.export">
+          <svg class="icon" aria-hidden="true"><use href="#i-image"></use></svg>
+          <span class="action-label" data-i18n="nav.export">Export 3:4 card</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="intro-band" aria-labelledby="hero-title">
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">ZERO-SCRAPING · OFFLINE DATA · NO SIGN-UP</p>
+          <h1 id="hero-title" data-i18n="hero.title">Find the home between everyone’s commute.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Overlap 1–3 commutes, screen indicative room rents, test the real monthly cost, then jump to trusted rental portals and official HDB/URA statistics.</p>
+          <div class="trust-row">
+            <span class="trust-pill"><svg class="icon" aria-hidden="true"><use href="#i-train"></use></svg><span data-i18n="hero.estimateBadge">Estimated MRT + transfer + hub access minutes</span></span>
+            <span class="trust-pill trust-pill-muted"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><span data-i18n="hero.localBadge">Private by design · state stays in your URL</span></span>
+          </div>
+        </div>
+
+        <aside class="plan-snapshot" aria-labelledby="snapshot-label">
+          <div class="snapshot-route" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p class="snapshot-label" id="snapshot-label" data-i18n="hero.summaryLabel">Current plan</p>
+          <div class="snapshot-main">
+            <strong id="snapshot-station">Kent Ridge</strong>
+            <span id="snapshot-room">HDB Common</span>
+          </div>
+          <div class="snapshot-commuters" id="snapshot-commuters"></div>
+          <div class="snapshot-foot">
+            <span data-i18n="finder.budget">Max room budget</span>
+            <strong id="snapshot-budget">S$1,300</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container app-shell">
+      <nav class="tool-tabs" role="tablist" aria-label="Planning tools" data-i18n-aria-label="tabs.label">
+        <button type="button" class="tool-tab is-active" role="tab" id="tab-find" aria-selected="true" aria-controls="panel-find" data-tab="find">
+          <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"></use></svg></span>
+          <span class="tab-copy"><strong data-i18n="tabs.find">Overlap finder</strong><small data-i18n="tabs.findSub">Find stations that work for everyone</small></span>
+        </button>
+        <button type="button" class="tool-tab" role="tab" id="tab-cost" aria-selected="false" aria-controls="panel-cost" data-tab="cost" tabindex="-1">
+          <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-wallet"></use></svg></span>
+          <span class="tab-copy"><strong data-i18n="tabs.cost">Fair rent &amp; true cost</strong><small data-i18n="tabs.costSub">Check the quote and upfront cash</small></span>
+        </button>
+        <button type="button" class="tool-tab" role="tab" id="tab-links" aria-selected="false" aria-controls="panel-links" data-tab="links" tabindex="-1">
+          <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+          <span class="tab-copy"><strong data-i18n="tabs.links">Smart search links</strong><small data-i18n="tabs.linksSub">Search portals and official data</small></span>
+        </button>
+        <button type="button" class="tool-tab" role="tab" id="tab-checklist" aria-selected="false" aria-controls="panel-checklist" data-tab="checklist" tabindex="-1">
+          <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-checklist"></use></svg></span>
+          <span class="tab-copy"><strong data-i18n="tabs.checklist">Red-flag checklist</strong><small data-i18n="tabs.checklistSub">20 checks before you pay</small></span>
+        </button>
+      </nav>
+
+      <section class="tab-panel is-active" id="panel-find" role="tabpanel" aria-labelledby="tab-find" data-panel="find">
+        <div class="finder-grid">
+          <aside class="panel control-panel">
+            <div class="section-heading">
+              <p class="section-kicker" data-i18n="finder.kicker">01 · OVERLAP FINDER</p>
+              <h2 data-i18n="finder.title">Start with everyone’s real door-to-door limit.</h2>
+              <p data-i18n="finder.lead">Commute estimates include riding time, a 4-minute penalty per MRT line change, and local access time to each hub.</p>
+            </div>
+
+            <div class="form-block">
+              <div class="form-block-head">
+                <div>
+                  <h3 data-i18n="finder.commuters">Commuters</h3>
+                  <span class="subtle-chip" data-i18n="finder.commutersHint">1–3 people</span>
+                </div>
+                <button type="button" class="btn btn-small btn-secondary" id="add-commuter">
+                  <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+                  <span data-i18n="finder.addCommuter">Add commuter</span>
+                </button>
+              </div>
+              <div id="commuter-list" class="commuter-list"></div>
+              <p class="inline-message" id="commuter-limit-message" role="status" hidden></p>
+            </div>
+
+            <div class="form-block">
+              <div class="form-label-row">
+                <label class="field-label" data-i18n="finder.roomType">Room type</label>
+              </div>
+              <div id="finder-room-types" class="choice-grid" role="radiogroup" aria-labelledby="finder-room-label" data-i18n-aria-label="finder.roomType"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label class="field-label" for="budget-input" data-i18n="finder.budget">Max room budget</label>
+                <div class="input-with-prefix">
+                  <span>S$</span>
+                  <input id="budget-input" type="number" inputmode="numeric" min="300" max="50000" step="50" value="1300" aria-describedby="budget-hint">
+                </div>
+                <p class="field-hint" id="budget-hint" data-i18n="finder.budgetHint">Compared with the low end of each indicative band</p>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="region-select" data-i18n="finder.region">Preferred region</label>
+                <select id="region-select" class="select-input">
+                  <option value="all" data-i18n="region.all">All regions</option>
+                  <option value="central" data-i18n="region.central">Central</option>
+                  <option value="east" data-i18n="region.east">East</option>
+                  <option value="west" data-i18n="region.west">West</option>
+                  <option value="north" data-i18n="region.north">North</option>
+                  <option value="northeast" data-i18n="region.northeast">North-East</option>
+                </select>
+              </div>
+            </div>
+            <p class="form-note"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="finder.formHint">Tip: start broad, then shorten the limits. If no station passes, Compass shows the closest near-matches.</span></p>
+          </aside>
+
+          <section class="panel results-panel" aria-labelledby="results-title">
+            <div class="results-head">
+              <div>
+                <p class="section-kicker" data-i18n="results.kicker">RANKED SHORTLIST</p>
+                <h2 id="results-title">Kent Ridge</h2>
+                <p id="results-subtitle"></p>
+              </div>
+              <div class="results-count-wrap">
+                <strong id="results-count">0</strong>
+                <span id="results-count-label"></span>
+              </div>
+            </div>
+            <div id="results-list" class="result-list" aria-live="polite"></div>
+          </section>
+        </div>
+
+        <section class="panel map-panel" aria-labelledby="map-title">
+          <div class="map-head">
+            <div>
+              <p class="section-kicker" data-i18n="map.kicker">SCHEMATIC NETWORK</p>
+              <h2 id="map-title" data-i18n="map.title">See the compromise before you book a viewing.</h2>
+              <p data-i18n="map.lead">Only the six core MRT lines are shown. Hubs and top matches are labelled; select any station node to inspect it.</p>
+            </div>
+            <div class="map-legend" aria-label="Map legend">
+              <span><i class="legend-dot legend-hub"></i><span data-i18n="map.legendHub">Commuter hub</span></span>
+              <span><i class="legend-dot legend-match"></i><span data-i18n="map.legendMatch">Top match</span></span>
+              <span><i class="legend-dot legend-station"></i><span data-i18n="map.legendStation">Curated station</span></span>
+            </div>
+          </div>
+          <p class="map-mobile-hint"><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg><span data-i18n="map.swipe">Swipe the map horizontally · select a station node</span></p>
+          <div class="map-layout">
+            <div class="map-scroll" id="map-scroll" tabindex="0" aria-label="Interactive schematic MRT map">
+              <div id="mrt-map" class="mrt-map"></div>
+            </div>
+            <aside class="station-inspector" id="station-inspector" aria-live="polite"></aside>
+          </div>
+        </section>
+      </section>
+
+      <section class="tab-panel" id="panel-cost" role="tabpanel" aria-labelledby="tab-cost" data-panel="cost" hidden>
+        <div class="cost-grid">
+          <section class="panel quote-panel" aria-labelledby="cost-title">
+            <div class="section-heading">
+              <p class="section-kicker" data-i18n="cost.kicker">02 · FAIR-RENT &amp; TRUE COST</p>
+              <h2 id="cost-title" data-i18n="cost.title">A rent can fit the budget and still hide costs.</h2>
+              <p data-i18n="cost.lead">Compare the quote with an indicative band, then see the monthly total, upfront cash, and income guideline behind it.</p>
+            </div>
+            <div class="cost-input-card">
+              <h3 data-i18n="cost.inputsTitle">Quote check</h3>
+              <div class="field-group">
+                <label class="field-label" for="cost-station" data-i18n="cost.station">Station</label>
+                <select id="cost-station" class="select-input"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" data-i18n="finder.roomType">Room type</label>
+                <div id="cost-room-types" class="choice-grid choice-grid-compact" role="radiogroup" aria-label="Room type" data-i18n-aria-label="finder.roomType"></div>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="quoted-rent" data-i18n="cost.quotedRent">Quoted monthly rent</label>
+                <div class="input-with-prefix">
+                  <span>S$</span>
+                  <input id="quoted-rent" type="number" inputmode="decimal" min="100" max="20000" step="10" value="1250">
+                </div>
+              </div>
+            </div>
+            <div id="fair-rent-output" class="fair-output" aria-live="polite"></div>
+            <p class="form-note"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="cost.fairNote">Below / fair / high compares your quote with ±10% of the indicative band midpoint. It is a screening signal, not a valuation.</span></p>
+          </section>
+
+          <section class="panel true-cost-panel" aria-labelledby="true-cost-title">
+            <div class="cost-panel-head">
+              <div>
+                <p class="section-kicker" data-i18n="cost.trueKicker">MONTHLY + MOVE-IN</p>
+                <h2 id="true-cost-title" data-i18n="cost.trueTitle">True-cost breakdown</h2>
+                <p data-i18n="cost.trueLead">Adjust recurring extras and lease terms. Transport is included in the personal monthly total.</p>
+              </div>
+              <button type="button" class="btn btn-small btn-quiet" id="reset-costs" data-i18n-title="tooltip.resetCosts">
+                <svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg>
+                <span data-i18n="cost.reset">Reset extras</span>
+              </button>
+            </div>
+
+            <div class="cost-form-grid">
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.utilities">Utilities / PUB share</span>
+                <span class="input-with-prefix"><span>S$</span><input id="cost-utilities" type="number" min="0" max="2000" step="5" value="80"></span>
+                <small data-i18n="cost.utilitiesHint">Monthly share</small>
+              </label>
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.wifi">Wi-Fi</span>
+                <span class="input-with-prefix"><span>S$</span><input id="cost-wifi" type="number" min="0" max="500" step="5" value="40"></span>
+                <small data-i18n="cost.wifiHint">Monthly share</small>
+              </label>
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.aircon">Aircon servicing</span>
+                <span class="input-with-prefix"><span>S$</span><input id="cost-aircon" type="number" min="0" max="1000" step="5" value="60"></span>
+                <small data-i18n="cost.airconHint">Monthly amortized share</small>
+              </label>
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.transport">MRT / bus transport</span>
+                <span class="input-with-prefix"><span>S$</span><input id="cost-transport" type="number" min="0" max="3000" step="5" value="120"></span>
+                <small data-i18n="cost.transportHint">Estimated monthly spend</small>
+              </label>
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.lease">Lease length</span>
+                <span class="input-with-suffix"><input id="cost-lease" type="number" min="1" max="48" step="1" value="12"><span data-i18n="cost.monthsUnit">months</span></span>
+                <small data-i18n="cost.leaseHint">1–48 months</small>
+              </label>
+              <label class="number-field">
+                <span class="field-label" data-i18n="cost.deposit">Security deposit</span>
+                <span class="input-with-suffix"><input id="cost-deposit" type="number" min="0" max="3" step="0.5" value="1"><span data-i18n="cost.monthsUnit">months</span></span>
+                <small data-i18n="cost.depositHint">Months of base rent</small>
+              </label>
+            </div>
+
+            <div id="true-cost-output" class="true-cost-output" aria-live="polite"></div>
+            <p class="form-note"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="cost.assumption">Stamp-duty estimate assumes a residential lease of up to four years. Transport, sharing, and repairs vary by person and home.</span></p>
+          </section>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="panel-links" role="tabpanel" aria-labelledby="tab-links" data-panel="links" hidden>
+        <section class="panel links-panel">
+          <div class="section-heading links-heading">
+            <p class="section-kicker" data-i18n="links.kicker">03 · SMART SEARCH LINKS</p>
+            <h2 data-i18n="links.title">Leave with a focused search, not twenty open tabs.</h2>
+            <p data-i18n="links.lead">We pre-fill search phrases from your selected station, room type, and budget. Compass never scrapes listings or stores search data.</p>
+          </div>
+          <div class="search-context" id="link-context"></div>
+
+          <div class="subsection-head">
+            <div>
+              <h3 data-i18n="links.portalsTitle">Rental portals</h3>
+              <p data-i18n="links.portalsLead">Opens the portal’s own search page in a new tab. Review filters and listing details there.</p>
+            </div>
+          </div>
+          <div class="provider-grid">
+            <article class="provider-card">
+              <div class="provider-head">
+                <span class="provider-mark provider-pg" aria-hidden="true">PG</span>
+                <div><h4 data-i18n="provider.propertyGuru.title">PropertyGuru SG</h4><p data-i18n="provider.propertyGuru.desc">Large Singapore rental marketplace with room and whole-unit filters.</p></div>
+              </div>
+              <a class="btn btn-secondary link-action" data-link-key="propertyGuru" href="https://www.propertyguru.com.sg/property-for-rent" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="links.open">Open search</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </article>
+            <article class="provider-card">
+              <div class="provider-head">
+                <span class="provider-mark provider-99" aria-hidden="true">99</span>
+                <div><h4 data-i18n="provider.ninetyNine.title">99.co</h4><p data-i18n="provider.ninetyNine.desc">Map-led rental search with room and condo options.</p></div>
+              </div>
+              <a class="btn btn-secondary link-action" data-link-key="ninetyNine" href="https://www.99.co/singapore/rent" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="links.open">Open search</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </article>
+            <article class="provider-card">
+              <div class="provider-head">
+                <span class="provider-mark provider-carousell" aria-hidden="true">C</span>
+                <div><h4 data-i18n="provider.carousell.title">Carousell SG</h4><p data-i18n="provider.carousell.desc">Classifieds marketplace; useful for direct listings, but screen every lister carefully.</p></div>
+              </div>
+              <a class="btn btn-secondary link-action" data-link-key="carousell" href="https://www.carousell.sg/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="links.open">Open search</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </article>
+          </div>
+
+          <div class="links-split">
+            <div>
+              <div class="subsection-head">
+                <div>
+                  <h3 data-i18n="links.officialTitle">Official market references</h3>
+                  <p data-i18n="links.officialLead">Use HDB and URA statistics to verify medians before you negotiate or sign.</p>
+                </div>
+              </div>
+              <div class="official-grid">
+                <article class="official-card">
+                  <span class="provider-mark provider-hdb" aria-hidden="true">HDB</span>
+                  <div class="official-copy"><h4 data-i18n="provider.hdb.title">HDB renting information</h4><p data-i18n="provider.hdb.desc">Official HDB guidance for renting out flats and checking rules.</p></div>
+                  <a class="icon-link" data-link-key="hdbStats" href="https://www.hdb.gov.sg/" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="links.openOfficial">Open official data</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+                  </a>
+                </article>
+                <article class="official-card">
+                  <span class="provider-mark provider-ura" aria-hidden="true">URA</span>
+                  <div class="official-copy"><h4 data-i18n="provider.ura.title">URA private residential rentals</h4><p data-i18n="provider.ura.desc">Official URA rental contracts and median-rent reference data.</p></div>
+                  <a class="icon-link" data-link-key="uraStats" href="https://www.ura.gov.sg/property-market-information/pmiResidentialRentalByProject" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="links.openOfficial">Open official data</span><svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+                  </a>
+                </article>
+              </div>
+            </div>
+
+            <div class="xhs-card">
+              <div class="subsection-head">
+                <div>
+                  <h3 data-i18n="links.xhsTitle">Xiaohongshu search phrase</h3>
+                  <p data-i18n="links.xhsLead">Copy a ready-to-search phrase for community tips and recent viewing notes.</p>
+                </div>
+              </div>
+              <div class="phrase-row">
+                <span class="phrase-label" data-i18n="links.xhsZh">中文 phrase</span>
+                <code id="xhs-phrase-zh"></code>
+                <button type="button" class="btn btn-small btn-secondary" data-copy-xhs="zh"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span data-i18n="links.copy">Copy phrase</span></button>
+              </div>
+              <div class="phrase-row">
+                <span class="phrase-label" data-i18n="links.xhsEn">English phrase</span>
+                <code id="xhs-phrase-en"></code>
+                <button type="button" class="btn btn-small btn-secondary" data-copy-xhs="en"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span data-i18n="links.copy">Copy phrase</span></button>
+              </div>
+            </div>
+          </div>
+
+          <p class="form-note links-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><span data-i18n="links.safetyNote">External links open in a new tab with noopener and noreferrer. Always verify agent registration, ownership, and listing details on the destination site.</span></p>
+        </section>
+      </section>
+
+      <section class="tab-panel" id="panel-checklist" role="tabpanel" aria-labelledby="tab-checklist" data-panel="checklist" hidden>
+        <section class="panel checklist-panel">
+          <div class="checklist-top">
+            <div class="section-heading">
+              <p class="section-kicker" data-i18n="checklist.kicker">04 · RED-FLAG CHECKLIST</p>
+              <h2 data-i18n="checklist.title">Twenty checks that make a viewing less of a gamble.</h2>
+              <p data-i18n="checklist.lead">Tick items as you verify them. Progress is saved only in this browser, not sent anywhere.</p>
+            </div>
+            <div class="progress-card">
+              <div class="progress-card-head">
+                <span data-i18n="checklist.progressLabel">Viewing readiness</span>
+                <strong id="checklist-progress-text">0 / 20</strong>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="checklist-progress-track"><span id="checklist-progress-bar"></span></div>
+              <div class="progress-foot">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg><span data-i18n="checklist.saved">Saved locally</span></span>
+                <button type="button" class="text-btn" id="reset-checklist"><svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg><span data-i18n="checklist.reset">Reset progress</span></button>
+              </div>
+            </div>
+          </div>
+          <p class="checklist-done" id="checklist-done" hidden><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="checklist.done">Checklist complete. Re-read anything marked Critical before paying.</span></p>
+          <div id="checklist-categories" class="checklist-grid"></div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="disclaimer-box">
+        <span class="disclaimer-icon"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span>
+        <div>
+          <h2 data-i18n="footer.disclaimerTitle">Read this before relying on a number</h2>
+          <p data-i18n="footer.disclaimer">Commute times are estimated MRT + transfer + hub access minutes. Rent bands are indicative reference ranges (SGD), not live listings or official medians. Verify official HDB/URA data, current occupancy rules, and the tenancy agreement before signing.</p>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-guides">
+          <h3 data-i18n="footer.guidesTitle">Quick-start guides</h3>
+          <div class="guide-links">
+            <a href="./guides/nus.html"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg><span data-i18n="footer.guideNus">NUS room &amp; commute guide</span></a>
+            <a href="./guides/ntu.html"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg><span data-i18n="footer.guideNtu">NTU room &amp; commute guide</span></a>
+            <a href="./guides/smu.html"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg><span data-i18n="footer.guideSmu">SMU room &amp; commute guide</span></a>
+            <a href="./guides/cbd.html"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg><span data-i18n="footer.guideCbd">CBD professional room guide</span></a>
+          </div>
+        </div>
+        <div class="footer-privacy">
+          <p data-i18n="footer.privacy">No account, analytics script, API key, or backend. Language and checklist progress stay in localStorage.</p>
+          <span data-i18n="footer.build">SG Rent Compass · Static MVP · Estimates only</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="section-kicker">SHARE · PNG · 3:4</p>
+          <h2 id="share-title" data-i18n="share.title">Your Singapore rental plan</h2>
+          <p data-i18n="share.lead">Share the link to reopen this exact plan, or download a crisp 3:4 card for roommates and social posts.</p>
+        </div>
+        <button type="button" class="icon-btn" id="dialog-close" aria-label="Close" data-i18n-aria-label="share.close"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button>
+      </div>
+      <div class="dialog-grid">
+        <div class="card-preview-wrap">
+          <canvas id="summary-card" width="1080" height="1440" role="img" aria-label="Preview of the 1080 by 1440 rental summary card" data-i18n-aria-label="share.previewAria"></canvas>
+          <span class="preview-format" data-i18n="share.formatNote">PNG · 1080 × 1440 · 3:4</span>
+        </div>
+        <div class="share-controls">
+          <div class="share-control-block">
+            <label class="field-label" for="share-url" data-i18n="share.urlLabel">Shareable plan URL</label>
+            <textarea id="share-url" rows="4" readonly spellcheck="false"></textarea>
+            <button type="button" class="btn btn-secondary btn-block" id="copy-link-dialog">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <span data-i18n="share.copyLink">Copy plan link</span>
+            </button>
+          </div>
+          <div class="share-control-block share-download-block">
+            <span class="share-card-name" data-i18n="share.cardTitle">Roommate-ready summary card</span>
+            <p data-i18n="share.lead">Share the link to reopen this exact plan, or download a crisp 3:4 card for roommates and social posts.</p>
+            <button type="button" class="btn btn-primary btn-block" id="download-card">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+              <span data-i18n="share.download">Download PNG card</span>
+            </button>
+          </div>
+          <div class="share-mini-summary" id="share-mini-summary"></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript">SG Rent Compass needs JavaScript enabled to calculate commutes, update links, and generate the share card.</div>
+  </noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

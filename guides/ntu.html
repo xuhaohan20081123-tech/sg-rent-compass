@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M32 12l10 30-10-7-10 7z' fill='%23fff'/%3E%3C/svg%3E">
+  <title>NTU Rental &amp; MRT Commute Guide | SG Rent Compass</title>
+  <meta name="description" content="A bilingual, indicative guide to choosing a room near NTU by estimated Pioneer MRT commute, transfer time, and monthly rent band.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sg-rent-compass.pages.dev/guides/ntu.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SG Rent Compass">
+  <meta property="og:title" content="NTU Rental &amp; MRT Commute Guide">
+  <meta property="og:description" content="Use Pioneer as a planning proxy, test the East-West corridor, and compare indicative room bands.">
+  <meta property="og:url" content="https://sg-rent-compass.pages.dev/guides/ntu.html">
+  <meta property="og:locale" content="en_SG">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "NTU Rental & MRT Commute Guide",
+      "description": "A bilingual, indicative guide to choosing a room near NTU by estimated Pioneer MRT commute, transfer time, and monthly rent band.",
+      "url": "https://sg-rent-compass.pages.dev/guides/ntu.html",
+      "inLanguage": ["en-SG", "zh-CN"],
+      "isPartOf": {
+        "@type": "WebApplication",
+        "name": "SG Rent Compass",
+        "url": "https://sg-rent-compass.pages.dev/"
+      }
+    }
+  </script>
+  <style>
+    :root{--canvas:#f6f8fa;--ink:#0f172a;--muted:#475569;--teal:#0f766e;--teal-dark:#0b5f59;--border:#d7e0e8;--white:#fff;--amber:#b45309}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--canvas);color:var(--ink);font-family:"Avenir Next","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--teal-dark);text-underline-offset:3px}
+    a:focus-visible,button:focus-visible{outline:3px solid #d97706;outline-offset:3px}
+    [data-lang]{display:none!important}
+    html[data-active-lang="en"] [data-lang="en"],html[data-active-lang="zh"] [data-lang="zh"]{display:revert!important}
+    .skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;background:var(--ink);color:#fff;border-radius:6px}
+    .skip-link:focus{top:10px}
+    .wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--border)}
+    .header-row{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap}
+    .brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:900}
+    .header-tools{display:flex;align-items:center;gap:10px;min-width:0}
+    .back-link{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+    .lang-switch{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:8px;background:var(--canvas)}
+    .lang-switch button{border:0;border-radius:6px;background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:800;padding:6px 9px;cursor:pointer;white-space:nowrap}
+    .lang-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+    .hero{background:var(--white);border-bottom:1px solid var(--border)}
+    .hero-grid{display:grid;gap:34px;padding:46px 0 44px}
+    .eyebrow{margin:0 0 12px;color:var(--teal-dark);font-size:12px;font-weight:800;text-transform:uppercase}
+    h1{margin:0;max-width:760px;font-size:34px;line-height:1.12;font-weight:850}
+    .lead{margin:18px 0 0;max-width:700px;color:var(--muted);font-size:17px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid transparent;border-radius:8px;font-weight:800;text-decoration:none;line-height:1.25}
+    .btn-primary{background:var(--teal);color:#fff}
+    .btn-primary:hover{background:var(--teal-dark)}
+    .btn-secondary{background:#fff;color:var(--ink);border-color:var(--border)}
+    .fine{margin:14px 0 0;color:var(--muted);font-size:13px}
+    .route-panel{border:1px solid var(--border);border-radius:8px;padding:18px 18px 16px;background:var(--canvas)}
+    .panel-label{margin:0 0 12px;color:var(--muted);font-size:12px;font-weight:800;text-transform:uppercase}
+    .route-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .route-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+    .route-list li:last-child{border-bottom:0;padding-bottom:0}
+    .route-list small{display:block;color:var(--muted)}
+    .line-chip{display:inline-grid;place-items:center;min-width:38px;padding:3px 7px;border-radius:5px;color:#fff;font-size:12px;font-weight:900}
+    .ew{background:#147d64}.ns{background:#c92a2a}.dt{background:#2364aa}
+    .panel-note{margin:13px 0 0;color:var(--muted);font-size:12px}
+    .section{padding:48px 0;border-bottom:1px solid var(--border)}
+    .section.white{background:var(--white)}
+    .section-grid{display:grid;gap:28px}
+    .prose{max-width:760px}
+    h2{margin:0 0 14px;font-size:27px;line-height:1.2}
+    h3{margin:0 0 8px;font-size:18px;line-height:1.3}
+    .prose p{margin:0 0 14px;color:var(--muted)}
+    .steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+    .steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+    .step-no{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#d9efec;color:var(--teal-dark);font-weight:900;font-size:13px}
+    .steps p{margin:3px 0 0;color:var(--muted);font-size:14px}
+    .station-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+    .station-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--border)}
+    .station-row strong{display:block}
+    .station-row small{display:block;color:var(--muted);margin-top:2px}
+    .rent{text-align:right;white-space:nowrap}
+    .rent strong{font-variant-numeric:tabular-nums}
+    .rent small{font-size:12px}
+    .callout{border-left:4px solid var(--amber);padding:10px 0 10px 14px;margin-top:20px;color:var(--muted);font-size:14px}
+    .faq{display:grid;gap:22px}
+    .faq article{max-width:800px}
+    .faq p{margin:5px 0 0;color:var(--muted)}
+    .cta-band{background:var(--ink);color:#fff;padding:38px 0}
+    .cta-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta-row h2{margin:0 0 6px;font-size:26px}
+    .cta-row p{margin:0;color:#cbd5e1}
+    .cta-row .btn-primary{background:#fff;color:var(--ink);flex:none}
+    .related{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:14px;font-weight:700}
+    footer{padding:28px 0 36px;color:var(--muted);font-size:13px}
+    .footer-row{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer p{margin:0;max-width:700px}
+    @media (min-width:860px){
+      .wrap{width:min(1120px,calc(100% - 56px))}
+      .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(310px,.7fr);align-items:center;padding:58px 0 54px}
+      h1{font-size:46px}.section{padding:58px 0}
+      .section-grid{grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:54px}
+      .prose-wide{max-width:820px}
+    }
+    @media (max-width:640px){
+      .back-link{display:none}.brand{font-size:14px}.actions .btn{width:100%}
+      .station-row{align-items:flex-start}.cta-row{align-items:flex-start;flex-direction:column}.cta-row .btn-primary{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body
+  data-title-en="NTU Rental &amp; MRT Commute Guide | SG Rent Compass"
+  data-title-zh="NTU 租房与地铁通勤指南 | SG Rent Compass"
+  data-desc-en="A bilingual, indicative guide to choosing a room near NTU by estimated Pioneer MRT commute, transfer time, and monthly rent band."
+  data-desc-zh="以预估先驱地铁站通勤、换乘时间和参考租金区间，规划 NTU 附近租房的双语实用指南。">
+  <a class="skip-link" href="#main"><span data-lang="en">Skip to guide</span><span data-lang="zh">跳到正文</span></a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" data-home-link><span class="brand-mark" aria-hidden="true">RC</span><span>SG Rent Compass</span></a>
+      <div class="header-tools">
+        <a class="back-link" href="../index.html" data-home-link><span data-lang="en">Open planner</span><span data-lang="zh">打开规划器</span></a>
+        <div class="lang-switch" role="group" aria-label="Language / 语言">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span data-lang="en">NTU commuter guide</span><span data-lang="zh">NTU 通勤租房指南</span></p>
+          <h1><span data-lang="en">Start with Pioneer, then price the last 12 minutes.</span><span data-lang="zh">先驱站只是起点，别漏掉最后 12 分钟。</span></h1>
+          <p class="lead"><span data-lang="en">NTU's main campus sits beyond the MRT network. This planner uses Pioneer MRT plus an estimated 12-minute campus access leg, and opens with a 40-minute limit so the trade-off is visible.</span><span data-lang="zh">NTU 主校区并不在地铁站门口。本规划器用先驱地铁站加预估 12 分钟校园接驳作为代理，并默认以 40 分钟上限打开，方便看清取舍。</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html?hub=ntu&amp;max=40&amp;lang=en" data-plan-link data-hub="ntu" data-max="40"><span data-lang="en">Open planner with NTU at 40 min</span><span data-lang="zh">用 NTU 40 分钟打开规划器</span></a>
+            <a class="btn btn-secondary" href="../index.html?lang=en" data-home-link><span data-lang="en">Open default demo</span><span data-lang="zh">打开默认示例</span></a>
+          </div>
+          <p class="fine"><span data-lang="en">No sign-up. Estimates only: MRT ride + 4 min per line change + local access. Rent bands are indicative, not live listings.</span><span data-lang="zh">无需注册。数据仅为估算：地铁乘车 + 每次换线 4 分钟 + 本地接驳；租金区间仅供参考，并非实时房源。</span></p>
+        </div>
+        <aside class="route-panel" aria-label="Illustrative NTU route">
+          <p class="panel-label"><span data-lang="en">Route proxy</span><span data-lang="zh">路线代理点</span></p>
+          <ul class="route-list">
+            <li><span><strong>Pioneer</strong><small><span data-lang="en">East-West Line + ~12 min campus access</span><span data-lang="zh">东西线 + 预估 12 分钟校园接驳</span></small></span><span class="line-chip ew">EW</span></li>
+            <li><span><strong>Boon Lay / Jurong East</strong><small><span data-lang="en">East-West corridor options to compare</span><span data-lang="zh">可一起比较的东西线选项</span></small></span><span class="line-chip ew">EW</span></li>
+            <li><span><strong>Raffles Place CBD</strong><small><span data-lang="en">Possible second commuter for a shared plan</span><span data-lang="zh">合租计划中的第二位通勤者</span></small></span><span class="line-chip ew">EW</span><span class="line-chip ns">NS</span></li>
+          </ul>
+          <p class="panel-note"><span data-lang="en">Campus shuttle and bus timings vary by school, gate, and time of day.</span><span data-lang="zh">校园班车与巴士时间会因学院、校门和时段而变化。</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap section-grid">
+        <article class="prose prose-wide">
+          <p class="eyebrow"><span data-lang="en">Stations to test first</span><span data-lang="zh">优先测试的地铁站</span></p>
+          <h2><span data-lang="en">The western end can stretch your room budget.</span><span data-lang="zh">把目光放在西端，预算通常更有余地。</span></h2>
+          <p><span data-lang="en">The figures below are rounded estimates to the NTU preset, paired with indicative monthly HDB common-room ranges. They describe the curated planning model, not current availability or official medians.</span><span data-lang="zh">下表的通勤时间是对 NTU 预设点的取整估算，租金为 HDB 普通房每月指示区间。它们描述的是离线规划模型，不代表当前房源或官方中位数。</span></p>
+          <ul class="station-list">
+            <li class="station-row"><span><strong>Pioneer</strong><small><span data-lang="en">~12 min estimated · 0 transfers</span><span data-lang="zh">预估约 12 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$750-1,000</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Boon Lay</strong><small><span data-lang="en">~16 min estimated · 0 transfers</span><span data-lang="zh">预估约 16 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$800-1,100</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Jurong East</strong><small><span data-lang="en">~22 min estimated · 0 transfers</span><span data-lang="zh">预估约 22 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$950-1,250</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Clementi</strong><small><span data-lang="en">~28 min estimated · 0 transfers</span><span data-lang="zh">预估约 28 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,050-1,400</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+          </ul>
+          <p class="callout"><span data-lang="en">A room near Pioneer and a room near Jurong East can differ sharply in both walkability and bus connections. Verify the exact address against your usual NTU school or hall.</span><span data-lang="zh">先驱站附近和裕廊东附近的房间，步行条件与巴士接驳可能差别很大。请按你常去的 NTU 学院或宿舍核对具体地址。</span></p>
+        </article>
+
+        <aside class="prose">
+          <p class="eyebrow"><span data-lang="en">Three-step check</span><span data-lang="zh">三步检查</span></p>
+          <h2><span data-lang="en">Do not stop at the MRT station.</span><span data-lang="zh">别只算到地铁站。</span></h2>
+          <ol class="steps">
+            <li><span class="step-no">1</span><div><h3><span data-lang="en">Keep NTU at 40 min first</span><span data-lang="zh">先保留 NTU 40 分钟</span></h3><p><span data-lang="en">The pre-filled limit includes the estimated campus leg. Tighten it after checking your real route.</span><span data-lang="zh">预填上限已经包含校园接驳估算；确认实际路线后再收紧。</span></p></div></li>
+            <li><span class="step-no">2</span><div><h3><span data-lang="en">Add a city-based roommate</span><span data-lang="zh">加入在市区上班的室友</span></h3><p><span data-lang="en">Compare NTU with CBD or one-north. The best overlap may be a compromise rather than a perfect match.</span><span data-lang="zh">把 NTU 与 CBD 或 one-north 一起比较，重叠区往往是双方都能接受的折中。</span></p></div></li>
+            <li><span class="step-no">3</span><div><h3><span data-lang="en">Check total monthly cost</span><span data-lang="zh">检查每月总成本</span></h3><p><span data-lang="en">A lower rent can disappear once PUB, Wi-Fi, aircon, transport, and upfront cash are counted.</span><span data-lang="zh">把水电、网络、冷气、交通和前期现金算进去后，较低的租金未必真的更省。</span></p></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section white">
+      <div class="wrap prose prose-wide">
+        <p class="eyebrow"><span data-lang="en">Privacy and limits</span><span data-lang="zh">隐私与限制</span></p>
+        <h2><span data-lang="en">What this guide can and cannot tell you.</span><span data-lang="zh">这份指南能做什么，不能做什么。</span></h2>
+        <div class="faq">
+          <article><h3><span data-lang="en">Is Pioneer a real-time NTU shuttle planner?</span><span data-lang="zh">这是 NTU 校园班车的实时规划器吗？</span></h3><p><span data-lang="en">No. Pioneer plus a fixed 12-minute access estimate is a consistent proxy for comparing rooms. Your actual time depends on the hall, school, gate, and waiting time.</span><span data-lang="zh">不是。先驱站加固定 12 分钟接驳估算，只是用于横向比较房源的统一代理；真实时间取决于宿舍、学院、校门和候车时间。</span></p></article>
+          <article><h3><span data-lang="en">Why does the planner show near-matches?</span><span data-lang="zh">为什么规划器会显示近似匹配？</span></h3><p><span data-lang="en">If every station exceeds a commute cap or starts above your budget, no strict match exists in the curated data. Near-matches show the smallest trade-offs instead of hiding the gap.</span><span data-lang="zh">如果所有站点都超过通勤上限或高于预算下限，离线数据中就没有严格匹配。近似匹配会透明展示最小取舍，而不是隐藏差距。</span></p></article>
+          <article><h3><span data-lang="en">Where do I verify rent?</span><span data-lang="zh">去哪里核实租金？</span></h3><p><span data-lang="en">Use the planner's official HDB and URA links for reference data, then verify actual listings, ownership, CEA registration, and lease terms before paying.</span><span data-lang="zh">可通过规划器内的 HDB 与 URA 官方链接查阅参考数据，并在付款前核实真实房源、产权、CEA 注册和租约条款。</span></p></article>
+        </div>
+        <div class="related" aria-label="Related guides">
+          <a href="nus.html"><span data-lang="en">NUS guide</span><span data-lang="zh">NUS 指南</span></a>
+          <a href="smu.html"><span data-lang="en">SMU guide</span><span data-lang="zh">SMU 指南</span></a>
+          <a href="cbd.html"><span data-lang="en">CBD guide</span><span data-lang="zh">CBD 指南</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-row">
+        <div><h2><span data-lang="en">Test NTU with a second commuter.</span><span data-lang="zh">把 NTU 和第二位通勤者一起测试。</span></h2><p><span data-lang="en">Open the planner with NTU pre-filled at 40 minutes, then adjust the room and budget.</span><span data-lang="zh">用预填的 NTU 40 分钟打开规划器，再调整房型与预算。</span></p></div>
+        <a class="btn btn-primary" href="../index.html?hub=ntu&amp;max=40&amp;lang=en" data-plan-link data-hub="ntu" data-max="40"><span data-lang="en">Find overlap for NTU</span><span data-lang="zh">寻找 NTU 通勤重叠区</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <p><span data-lang="en">SG Rent Compass is an offline-first planning aid. Commute and rent figures are estimates, not live listings, valuations, legal advice, or tax advice.</span><span data-lang="zh">SG Rent Compass 是离线优先的规划工具。通勤和租金数字均为估算，不构成实时房源、估价、法律或税务意见。</span></p>
+      <a href="../index.html" data-home-link><span data-lang="en">SG Rent Compass planner</span><span data-lang="zh">返回 SG Rent Compass 规划器</span></a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const page = document.body.dataset;
+      const description = document.querySelector('meta[name="description"]');
+      const buttons = Array.from(document.querySelectorAll('[data-set-lang]'));
+      const readSavedLanguage = () => { try { return localStorage.getItem('sgrc-language'); } catch { return null; } };
+      const saveLanguage = (language) => { try { localStorage.setItem('sgrc-language', language); } catch { /* Storage is optional. */ } };
+      const applyLanguage = (language, persist = true) => {
+        const lang = language === 'zh' ? 'zh' : 'en';
+        const suffix = lang === 'zh' ? 'Zh' : 'En';
+        root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        root.dataset.activeLang = lang;
+        document.title = page[`title${suffix}`];
+        if (description) description.setAttribute('content', page[`desc${suffix}`]);
+        buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.setLang === lang)));
+        document.querySelectorAll('[data-plan-link]').forEach((link) => {
+          const query = new URLSearchParams({ hub: link.dataset.hub || '', max: link.dataset.max || '35', lang });
+          link.href = `../index.html?${query.toString()}`;
+        });
+        document.querySelectorAll('[data-home-link]').forEach((link) => {
+          link.href = `../index.html?${new URLSearchParams({ lang }).toString()}`;
+        });
+        if (persist) saveLanguage(lang);
+      };
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const initial = requested === 'zh' || requested === 'en' ? requested : readSavedLanguage();
+      applyLanguage(initial, false);
+      buttons.forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.setLang)));
+    })();
+  </script>
+</body>
+</html>

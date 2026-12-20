@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" data-active-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M32 12l10 30-10-7-10 7z' fill='%23fff'/%3E%3C/svg%3E">
+  <title>NUS Rental &amp; MRT Commute Guide | SG Rent Compass</title>
+  <meta name="description" content="A bilingual, indicative guide to choosing a room near NUS by estimated MRT commute, transfer time, and monthly rent band.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sg-rent-compass.pages.dev/guides/nus.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SG Rent Compass">
+  <meta property="og:title" content="NUS Rental &amp; MRT Commute Guide">
+  <meta property="og:description" content="Start with Kent Ridge, test realistic limits, and compare indicative rent bands before viewing.">
+  <meta property="og:url" content="https://sg-rent-compass.pages.dev/guides/nus.html">
+  <meta property="og:locale" content="en_SG">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "NUS Rental & MRT Commute Guide",
+      "description": "A bilingual, indicative guide to choosing a room near NUS by estimated MRT commute, transfer time, and monthly rent band.",
+      "url": "https://sg-rent-compass.pages.dev/guides/nus.html",
+      "inLanguage": ["en-SG", "zh-CN"],
+      "isPartOf": {
+        "@type": "WebApplication",
+        "name": "SG Rent Compass",
+        "url": "https://sg-rent-compass.pages.dev/"
+      }
+    }
+  </script>
+  <style>
+    :root{--canvas:#f6f8fa;--ink:#0f172a;--muted:#475569;--teal:#0f766e;--teal-dark:#0b5f59;--border:#d7e0e8;--white:#fff;--amber:#b45309}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--canvas);color:var(--ink);font-family:"Avenir Next","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--teal-dark);text-underline-offset:3px}
+    a:focus-visible,button:focus-visible{outline:3px solid #d97706;outline-offset:3px}
+    [data-lang]{display:none!important}
+    html[data-active-lang="en"] [data-lang="en"],html[data-active-lang="zh"] [data-lang="zh"]{display:revert!important}
+    .skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;background:var(--ink);color:#fff;border-radius:6px}
+    .skip-link:focus{top:10px}
+    .wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--border)}
+    .header-row{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;text-decoration:none;white-space:nowrap}
+    .brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:900}
+    .header-tools{display:flex;align-items:center;gap:10px;min-width:0}
+    .back-link{font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+    .lang-switch{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:8px;background:var(--canvas)}
+    .lang-switch button{border:0;border-radius:6px;background:transparent;color:var(--muted);font:inherit;font-size:13px;font-weight:800;padding:6px 9px;cursor:pointer;white-space:nowrap}
+    .lang-switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+    .hero{background:var(--white);border-bottom:1px solid var(--border)}
+    .hero-grid{display:grid;gap:34px;padding:46px 0 44px}
+    .eyebrow{margin:0 0 12px;color:var(--teal-dark);font-size:12px;font-weight:800;text-transform:uppercase}
+    h1{margin:0;max-width:760px;font-size:34px;line-height:1.12;font-weight:850}
+    .lead{margin:18px 0 0;max-width:700px;color:var(--muted);font-size:17px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid transparent;border-radius:8px;font-weight:800;text-decoration:none;line-height:1.25}
+    .btn-primary{background:var(--teal);color:#fff}
+    .btn-primary:hover{background:var(--teal-dark)}
+    .btn-secondary{background:#fff;color:var(--ink);border-color:var(--border)}
+    .fine{margin:14px 0 0;color:var(--muted);font-size:13px}
+    .route-panel{border:1px solid var(--border);border-radius:8px;padding:18px 18px 16px;background:var(--canvas)}
+    .panel-label{margin:0 0 12px;color:var(--muted);font-size:12px;font-weight:800;text-transform:uppercase}
+    .route-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .route-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+    .route-list li:last-child{border-bottom:0;padding-bottom:0}
+    .route-list small{display:block;color:var(--muted)}
+    .line-chip{display:inline-grid;place-items:center;min-width:38px;padding:3px 7px;border-radius:5px;color:#fff;font-size:12px;font-weight:900}
+    .cc{background:#b86f00}.ew{background:#147d64}.ns{background:#c92a2a}.dt{background:#2364aa}.ne{background:#7a3e9d}
+    .panel-note{margin:13px 0 0;color:var(--muted);font-size:12px}
+    .section{padding:48px 0;border-bottom:1px solid var(--border)}
+    .section.white{background:var(--white)}
+    .section-grid{display:grid;gap:28px}
+    .prose{max-width:760px}
+    h2{margin:0 0 14px;font-size:27px;line-height:1.2}
+    h3{margin:0 0 8px;font-size:18px;line-height:1.3}
+    .prose p{margin:0 0 14px;color:var(--muted)}
+    .prose ul{margin:12px 0 0;padding-left:21px}
+    .prose li{margin:8px 0}
+    .steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+    .steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start}
+    .step-no{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#d9efec;color:var(--teal-dark);font-weight:900;font-size:13px}
+    .steps p{margin:3px 0 0;color:var(--muted);font-size:14px}
+    .station-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+    .station-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--border)}
+    .station-row strong{display:block}
+    .station-row small{display:block;color:var(--muted);margin-top:2px}
+    .rent{text-align:right;white-space:nowrap}
+    .rent strong{font-variant-numeric:tabular-nums}
+    .rent small{font-size:12px}
+    .callout{border-left:4px solid var(--amber);padding:10px 0 10px 14px;margin-top:20px;color:var(--muted);font-size:14px}
+    .faq{display:grid;gap:22px}
+    .faq article{max-width:800px}
+    .faq p{margin:5px 0 0;color:var(--muted)}
+    .cta-band{background:var(--ink);color:#fff;padding:38px 0}
+    .cta-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .cta-row h2{margin:0 0 6px;font-size:26px}
+    .cta-row p{margin:0;color:#cbd5e1}
+    .cta-row .btn-primary{background:#fff;color:var(--ink);flex:none}
+    .related{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:14px;font-weight:700}
+    footer{padding:28px 0 36px;color:var(--muted);font-size:13px}
+    .footer-row{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer p{margin:0;max-width:700px}
+    @media (min-width:860px){
+      .wrap{width:min(1120px,calc(100% - 56px))}
+      .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(310px,.7fr);align-items:center;padding:58px 0 54px}
+      h1{font-size:46px}
+      .section{padding:58px 0}
+      .section-grid{grid-template-columns:minmax(0,1.2fr) minmax(280px,.8fr);gap:54px}
+      .prose-wide{max-width:820px}
+    }
+    @media (max-width:640px){
+      .back-link{display:none}
+      .brand{font-size:14px}
+      .actions .btn{width:100%}
+      .station-row{align-items:flex-start}
+      .cta-row{align-items:flex-start;flex-direction:column}
+      .cta-row .btn-primary{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body
+  data-title-en="NUS Rental &amp; MRT Commute Guide | SG Rent Compass"
+  data-title-zh="NUS 租房与地铁通勤指南 | SG Rent Compass"
+  data-desc-en="A bilingual, indicative guide to choosing a room near NUS by estimated MRT commute, transfer time, and monthly rent band."
+  data-desc-zh="以预估地铁通勤、换乘时间和参考租金区间，规划 NUS 附近租房的双语实用指南。">
+  <a class="skip-link" href="#main"><span data-lang="en">Skip to guide</span><span data-lang="zh">跳到正文</span></a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../index.html" data-home-link><span class="brand-mark" aria-hidden="true">RC</span><span>SG Rent Compass</span></a>
+      <div class="header-tools">
+        <a class="back-link" href="../index.html" data-home-link><span data-lang="en">Open planner</span><span data-lang="zh">打开规划器</span></a>
+        <div class="lang-switch" role="group" aria-label="Language / 语言">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span data-lang="en">NUS commuter guide</span><span data-lang="zh">NUS 通勤租房指南</span></p>
+          <h1><span data-lang="en">Start with Kent Ridge, then test the real door-to-door trade-off.</span><span data-lang="zh">先看肯特岗，再核对真正的门到门通勤。</span></h1>
+          <p class="lead"><span data-lang="en">NUS is not one homogeneous commute. Use Kent Ridge MRT plus an estimated 8-minute campus access leg as a planning proxy, then compare rent and commute limits with roommates.</span><span data-lang="zh">去 NUS 不同教学楼的时间并不一样。这里用肯特岗地铁站加预估 8 分钟校园接驳作为规划起点，再和室友一起比较租金与通勤上限。</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="../index.html?hub=nus&amp;max=35&amp;lang=en" data-plan-link data-hub="nus" data-max="35"><span data-lang="en">Open planner with NUS at 35 min</span><span data-lang="zh">用 NUS 35 分钟打开规划器</span></a>
+            <a class="btn btn-secondary" href="../index.html?lang=en" data-home-link><span data-lang="en">Open blank demo</span><span data-lang="zh">打开默认示例</span></a>
+          </div>
+          <p class="fine"><span data-lang="en">No sign-up. Estimates only: MRT ride + 4 min per line change + local access. Rent bands are indicative, not live listings.</span><span data-lang="zh">无需注册。数据仅为估算：地铁乘车 + 每次换线 4 分钟 + 本地接驳；租金区间仅供参考，并非实时房源。</span></p>
+        </div>
+        <aside class="route-panel" aria-label="Illustrative NUS route">
+          <p class="panel-label"><span data-lang="en">Route proxy</span><span data-lang="zh">路线代理点</span></p>
+          <ul class="route-list">
+            <li><span><strong>Kent Ridge</strong><small><span data-lang="en">Circle Line + ~8 min campus access</span><span data-lang="zh">环线 + 预估 8 分钟校园接驳</span></small></span><span class="line-chip cc">CC</span></li>
+            <li><span><strong>Buona Vista / one-north</strong><small><span data-lang="en">Circle Line alternatives to test</span><span data-lang="zh">值得一起比较的环线备选</span></small></span><span class="line-chip cc">CC</span></li>
+            <li><span><strong>Raffles Place CBD</strong><small><span data-lang="en">Useful second commuter for a roommate plan</span><span data-lang="zh">可作为室友计划的第二位通勤者</span></small></span><span class="line-chip ns">NS</span><span class="line-chip ew">EW</span></li>
+          </ul>
+          <p class="panel-note"><span data-lang="en">Schematic planning proxy, not a campus-specific routing app.</span><span data-lang="zh">仅为示意图的规划代理点，不能替代具体教学楼路线。</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap section-grid">
+        <article class="prose prose-wide">
+          <p class="eyebrow"><span data-lang="en">Stations to test first</span><span data-lang="zh">优先测试的地铁站</span></p>
+          <h2><span data-lang="en">A short western corridor, not a single answer.</span><span data-lang="zh">沿着西部走廊比较，而不是只看一个站。</span></h2>
+          <p><span data-lang="en">The values below are the app's rounded estimates for reaching the NUS destination preset. HDB common-room bands are indicative monthly asking-rent ranges in SGD. Verify current listings and official HDB/URA statistics before committing.</span><span data-lang="zh">下表是应用内到达 NUS 预设点的取整估算。HDB 普通房区间是每月 SGD 指示性参考，并非实时报价；签约前请核对当前房源及 HDB/URA 官方数据。</span></p>
+          <ul class="station-list">
+            <li class="station-row"><span><strong>Kent Ridge</strong><small><span data-lang="en">~8 min estimated · 0 transfers</span><span data-lang="zh">预估约 8 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,150-1,400</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>one-north</strong><small><span data-lang="en">~11 min estimated · 0 transfers</span><span data-lang="zh">预估约 11 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,300-1,650</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Buona Vista</strong><small><span data-lang="en">~14 min estimated · 0 transfers</span><span data-lang="zh">预估约 14 分钟 · 0 次换乘</span></small></span><span class="rent"><strong>S$1,150-1,450</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Dover</strong><small><span data-lang="en">~20 min estimated · 1 transfer</span><span data-lang="zh">预估约 20 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,050-1,350</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Queenstown</strong><small><span data-lang="en">~23 min estimated · 1 transfer</span><span data-lang="zh">预估约 23 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,150-1,500</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+            <li class="station-row"><span><strong>Clementi</strong><small><span data-lang="en">~23 min estimated · 1 transfer</span><span data-lang="zh">预估约 23 分钟 · 1 次换乘</span></small></span><span class="rent"><strong>S$1,050-1,400</strong><small><span data-lang="en">HDB common / mo</span><span data-lang="zh">HDB 普通房 / 月</span></small></span></li>
+          </ul>
+          <p class="callout"><span data-lang="en">Walking distance is the hidden variable. Check the exact block, bus stop, and campus entry on a map before treating a station estimate as your daily commute.</span><span data-lang="zh">实际步行距离最容易被忽略。把地铁估算当作日常通勤之前，请先核对具体楼栋、巴士站和校园入口。</span></p>
+        </article>
+
+        <aside class="prose">
+          <p class="eyebrow"><span data-lang="en">Three-step check</span><span data-lang="zh">三步检查</span></p>
+          <h2><span data-lang="en">Make the limit realistic.</span><span data-lang="zh">把通勤上限设得贴近现实。</span></h2>
+          <ol class="steps">
+            <li><span class="step-no">1</span><div><h3><span data-lang="en">Set NUS to 35-40 min first</span><span data-lang="zh">先把 NUS 设为 35-40 分钟</span></h3><p><span data-lang="en">The guide link starts at 35 minutes. Raise it only if you accept the extra daily time.</span><span data-lang="zh">指南链接默认 35 分钟；只有在你接受每天多花时间时才提高上限。</span></p></div></li>
+            <li><span class="step-no">2</span><div><h3><span data-lang="en">Add a roommate's hub</span><span data-lang="zh">加入室友的目的地</span></h3><p><span data-lang="en">CBD, one-north, or another campus can narrow the shortlist quickly. Test up to three people.</span><span data-lang="zh">CBD、one-north 或其他学校会迅速缩小候选范围，最多可同时比较三人。</span></p></div></li>
+            <li><span class="step-no">3</span><div><h3><span data-lang="en">Click a result, then stress-test cost</span><span data-lang="zh">点选结果，再检查真实成本</span></h3><p><span data-lang="en">Selecting a station fills the fair-rent check, true monthly cost, and pre-filled portal searches.</span><span data-lang="zh">点选站点后，页面会同步填入租金判断、真实月成本及预填的找房搜索。</span></p></div></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section white">
+      <div class="wrap prose prose-wide">
+        <p class="eyebrow"><span data-lang="en">Privacy and limits</span><span data-lang="zh">隐私与限制</span></p>
+        <h2><span data-lang="en">Useful before you message an agent.</span><span data-lang="zh">联系中介前，先用来缩小范围。</span></h2>
+        <div class="faq">
+          <article><h3><span data-lang="en">Are these live rents or real-time MRT times?</span><span data-lang="zh">这些是实时租金或地铁时间吗？</span></h3><p><span data-lang="en">No. The app uses curated offline station topology, rounded ride-time estimates, a fixed transfer penalty, and indicative rent bands. It does not scrape portals or call a live API.</span><span data-lang="zh">不是。应用使用离线整理的站点拓扑、取整乘车估算、固定换乘惩罚和指示性租金区间，不抓取房源网站，也不调用实时 API。</span></p></article>
+          <article><h3><span data-lang="en">Why can an NUS-only search still miss?</span><span data-lang="zh">为什么只搜 NUS 也可能没有严格匹配？</span></h3><p><span data-lang="en">Your rent cap is compared with the low end of the selected room band. If nothing meets every filter, the planner shows clearly labelled near-matches.</span><span data-lang="zh">预算上限会与所选房型的区间下限比较；若没有房源满足所有筛选，规划器会明确显示“近似匹配”。</span></p></article>
+          <article><h3><span data-lang="en">What should I verify before paying?</span><span data-lang="zh">付款前应核实什么？</span></h3><p><span data-lang="en">Confirm ownership or CEA registration, view live, read the lease and inventory, document deposit terms, and check official HDB/URA rental statistics.</span><span data-lang="zh">请核实业主产权或 CEA 注册、实时看房、仔细阅读租约和物品清单、写明押金条款，并查阅 HDB/URA 官方租金数据。</span></p></article>
+        </div>
+        <div class="related" aria-label="Related guides">
+          <a href="ntu.html"><span data-lang="en">NTU guide</span><span data-lang="zh">NTU 指南</span></a>
+          <a href="smu.html"><span data-lang="en">SMU guide</span><span data-lang="zh">SMU 指南</span></a>
+          <a href="cbd.html"><span data-lang="en">CBD guide</span><span data-lang="zh">CBD 指南</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-row">
+        <div><h2><span data-lang="en">Compare NUS with a second commuter.</span><span data-lang="zh">把 NUS 和第二位通勤者一起比较。</span></h2><p><span data-lang="en">Open the planner with NUS pre-filled, then add a roommate in one click.</span><span data-lang="zh">用预填的 NUS 打开规划器，再一键添加室友。</span></p></div>
+        <a class="btn btn-primary" href="../index.html?hub=nus&amp;max=35&amp;lang=en" data-plan-link data-hub="nus" data-max="35"><span data-lang="en">Find overlap for NUS</span><span data-lang="zh">寻找 NUS 通勤重叠区</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <p><span data-lang="en">SG Rent Compass is an offline-first planning aid. Commute and rent figures are estimates, not live listings, valuations, legal advice, or tax advice.</span><span data-lang="zh">SG Rent Compass 是离线优先的规划工具。通勤和租金数字均为估算，不构成实时房源、估价、法律或税务意见。</span></p>
+      <a href="../index.html" data-home-link><span data-lang="en">SG Rent Compass planner</span><span data-lang="zh">返回 SG Rent Compass 规划器</span></a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const page = document.body.dataset;
+      const description = document.querySelector('meta[name="description"]');
+      const buttons = Array.from(document.querySelectorAll('[data-set-lang]'));
+
+      const readSavedLanguage = () => {
+        try { return localStorage.getItem('sgrc-language'); } catch { return null; }
+      };
+      const saveLanguage = (language) => {
+        try { localStorage.setItem('sgrc-language', language); } catch { /* Storage is optional. */ }
+      };
+      const applyLanguage = (language, persist = true) => {
+        const lang = language === 'zh' ? 'zh' : 'en';
+        const suffix = lang === 'zh' ? 'Zh' : 'En';
+        root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        root.dataset.activeLang = lang;
+        document.title = page[`title${suffix}`];
+        if (description) description.setAttribute('content', page[`desc${suffix}`]);
+        buttons.forEach((button) => {
+          button.setAttribute('aria-pressed', String(button.dataset.setLang === lang));
+        });
+        document.querySelectorAll('[data-plan-link]').forEach((link) => {
+          const query = new URLSearchParams({
+            hub: link.dataset.hub || '',
+            max: link.dataset.max || '35',
+            lang,
+          });
+          link.href = `../index.html?${query.toString()}`;
+        });
+        document.querySelectorAll('[data-home-link]').forEach((link) => {
+          const query = new URLSearchParams({ lang });
+          link.href = `../index.html?${query.toString()}`;
+        });
+        if (persist) saveLanguage(lang);
+      };
+
+      const requested = new URLSearchParams(window.location.search).get('lang');
+      const initial = requested === 'zh' || requested === 'en' ? requested : readSavedLanguage();
+      applyLanguage(initial, false);
+      buttons.forEach((button) => {
+        button.addEventListener('click', () => applyLanguage(button.dataset.setLang));
+      });
+    })();
+  </script>
+</body>
+</html>
